@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: java-spring-coding-agent
+
+gemini:
+  api:
+    key: YOUR-API-KEY
